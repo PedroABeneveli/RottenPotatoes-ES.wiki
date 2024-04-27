@@ -6,6 +6,10 @@ Essa aplicação foi desenvolvida pelo aluno Pedro Avila Beneveli, de matrícula
 
 Durante o desenvolvimento, foi utilizado recursos do RubyMine para executar a aplicação em ambiente de desenvolvimento, facilitando e acelerando a visualização de mudanças feitas no código.
 
+Como guia para o desenvolvimento dessa aplicação, seguiu-se os slides disponibilizados no Aprender3 e o capítulo 4 do seguinte livro, escrito por Armando Fox e David Patterson:
+
+```Engineering Software as a Service: An Agile Approach Using Cloud Computing Second Edition, 2.0b7```
+
 Infelizmente, nem todas as funcionalidades dos filmes está funcionando:
 * A primeira funcionalidade com problema é a de deletar um filme do banco de dados. O motivo do problema não foi identificado até agora, mas acredito que o motivo está na forma que está feita a chamada dos métodos _helper_, algum problema obscuro de roteamento, ou algum problema na própria implementação do método _helper_, já que quando apertamos no botão de deletar a aplicação simplesmente te leva de volta a tela de dados do filme, sem fazer nenhuma alteração no banco de dados.
 * A segunda funcionalidade com problema é a de atualização de dados de filmes. O problema tem como base o fato de que, na versão de rails utilizada, o método ```update_attributes(hash)``` está depreciado. Foram feitas diversas tentativas para achar alternativas para esse método, como tentar utilizar o método ```update_attribute(attribute, value)``` com cada elemento da hash enviada pela view, mas, infelizmente, não funcionou, como outras alternativas.
